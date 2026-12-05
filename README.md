@@ -112,6 +112,7 @@
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2032-two-out-of-three](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2032-two-out-of-three) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2103-rings-and-rods](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2103-rings-and-rods) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2206-divide-array-into-equal-pairs) |
 | [2351-first-letter-to-appear-twice](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2351-first-letter-to-appear-twice) |
@@ -233,6 +234,7 @@
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2103-rings-and-rods](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2103-rings-and-rods) |
 | [2109-adding-spaces-to-a-string](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2109-adding-spaces-to-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |

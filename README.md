@@ -159,6 +159,7 @@
 | [0836-rectangle-overlap](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0877-stone-game) |
 | [0991-broken-calculator](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0991-broken-calculator) |
+| [1025-divisor-game](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1025-divisor-game) |
 | [1140-stone-game-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1140-stone-game-ii) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1323-maximum-69-number](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1323-maximum-69-number) |
@@ -368,6 +369,7 @@
 | [0494-target-sum](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0877-stone-game) |
+| [1025-divisor-game](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1025-divisor-game) |
 | [1140-stone-game-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1140-stone-game-ii) |
 ## Sliding Window
 |  |
@@ -528,6 +530,7 @@
 | ------- |
 | [0486-predict-the-winner](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0877-stone-game) |
+| [1025-divisor-game](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1025-divisor-game) |
 | [1140-stone-game-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1140-stone-game-ii) |
 | [1927-sum-game](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2029-stone-game-ix) |
@@ -633,6 +636,7 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0319-bulb-switcher) |
+| [1025-divisor-game](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1025-divisor-game) |
 | [2396-strictly-palindromic-number](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2396-strictly-palindromic-number) |
 ## Geometry
 |  |
@@ -684,4 +688,8 @@
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0303-range-sum-query-immutable) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->

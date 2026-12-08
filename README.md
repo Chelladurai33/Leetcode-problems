@@ -63,6 +63,7 @@
 | [2161-partition-array-according-to-given-pivot](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2206-divide-array-into-equal-pairs) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2256-minimum-average-difference](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2256-minimum-average-difference) |
 | [2352-equal-row-and-column-pairs](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2352-equal-row-and-column-pairs) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
@@ -588,6 +589,7 @@
 | [0238-product-of-array-except-self](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0303-range-sum-query-immutable) |
 | [1140-stone-game-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1140-stone-game-ii) |
+| [2256-minimum-average-difference](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3903-smallest-stable-index-i) |
 ## Zero-Sum Game
 |  |

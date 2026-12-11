@@ -269,6 +269,7 @@
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3983-subsequence-after-one-replacement) |
 | [4006-count-valid-prefixes](https://github.com/Chelladurai33/Leetcode-problems/tree/master/4006-count-valid-prefixes) |
 | [4030-check-ascii-palindromic](https://github.com/Chelladurai33/Leetcode-problems/tree/master/4030-check-ascii-palindromic) |
 ## Stack
@@ -303,6 +304,7 @@
 | [2562-find-the-array-concatenation-value](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2562-find-the-array-concatenation-value) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3983-subsequence-after-one-replacement) |
 | [4030-check-ascii-palindromic](https://github.com/Chelladurai33/Leetcode-problems/tree/master/4030-check-ascii-palindromic) |
 ## Sorting
 |  |

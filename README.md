@@ -53,6 +53,7 @@
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1619-mean-of-array-after-removing-some-elements) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2029-stone-game-ix) |
 | [2032-two-out-of-three](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2032-two-out-of-three) |
 | [2057-smallest-index-with-equal-value](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2057-smallest-index-with-equal-value) |
@@ -351,6 +352,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0404-sum-of-left-leaves) |
 | [0841-keys-and-rooms](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0841-keys-and-rooms) |
+| [1992-find-all-groups-of-farmland](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -368,6 +370,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0404-sum-of-left-leaves) |
 | [0841-keys-and-rooms](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0841-keys-and-rooms) |
+| [1992-find-all-groups-of-farmland](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -541,6 +544,7 @@
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0059-spiral-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2352-equal-row-and-column-pairs](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2352-equal-row-and-column-pairs) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 ## Game Theory

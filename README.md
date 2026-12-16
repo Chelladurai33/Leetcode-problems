@@ -226,6 +226,7 @@
 | [0434-number-of-segments-in-a-string](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0434-number-of-segments-in-a-string) |
 | [0504-base-7](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0504-base-7) |
 | [0520-detect-capital](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0520-detect-capital) |
+| [0521-longest-uncommon-subsequence-i](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0696-count-binary-substrings](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0696-count-binary-substrings) |
 | [0984-string-without-aaa-or-bbb](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0984-string-without-aaa-or-bbb) |

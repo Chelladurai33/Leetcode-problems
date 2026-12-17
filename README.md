@@ -145,6 +145,7 @@
 | [0007-reverse-integer](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0013-roman-to-integer) |
+| [0043-multiply-strings](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0066-plus-one) |
 | [0319-bulb-switcher](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0319-bulb-switcher) |
@@ -216,6 +217,7 @@
 | [0008-string-to-integer-atoi](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0020-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0151-reverse-words-in-a-string) |
@@ -489,6 +491,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0043-multiply-strings) |
 | [0059-spiral-matrix-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0059-spiral-matrix-ii) |
 | [0412-fizz-buzz](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0412-fizz-buzz) |
 | [0495-teemo-attacking](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0495-teemo-attacking) |

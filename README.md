@@ -11,6 +11,7 @@
 | [0027-remove-element](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0046-permutations](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0051-n-queens) |
 | [0059-spiral-matrix-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0066-plus-one) |
@@ -107,6 +108,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0049-group-anagrams) |
 | [0347-top-k-frequent-elements](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0409-longest-palindrome) |
@@ -223,6 +225,7 @@
 | [0013-roman-to-integer](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0020-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0043-multiply-strings) |
+| [0049-group-anagrams](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0151-reverse-words-in-a-string) |
@@ -323,6 +326,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0274-h-index](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0274-h-index) |

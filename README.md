@@ -172,6 +172,7 @@
 | [0504-base-7](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0877-stone-game) |
 | [0991-broken-calculator](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0991-broken-calculator) |
@@ -371,6 +372,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0404-sum-of-left-leaves) |
+| [0672-bulb-switcher-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0841-keys-and-rooms) |
 | [1992-find-all-groups-of-farmland](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
@@ -389,6 +391,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0404-sum-of-left-leaves) |
+| [0672-bulb-switcher-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0841-keys-and-rooms) |
 | [1992-find-all-groups-of-farmland](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Dynamic Programming
@@ -466,6 +469,7 @@
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0461-hamming-distance](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0476-number-complement) |
+| [0672-bulb-switcher-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0693-binary-number-with-alternating-bits) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |

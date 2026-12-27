@@ -217,6 +217,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3870-count-commas-in-range](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3895-count-digit-appearances) |
 | [3908-valid-digit-number](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3908-valid-digit-number) |
 | [3959-check-good-integer](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3959-check-good-integer) |
@@ -290,6 +291,7 @@
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3983-subsequence-after-one-replacement) |
 | [4006-count-valid-prefixes](https://github.com/Chelladurai33/Leetcode-problems/tree/master/4006-count-valid-prefixes) |
 | [4030-check-ascii-palindromic](https://github.com/Chelladurai33/Leetcode-problems/tree/master/4030-check-ascii-palindromic) |
@@ -542,6 +544,7 @@
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3959-check-good-integer) |
 | [4020-elevator-requests-i](https://github.com/Chelladurai33/Leetcode-problems/tree/master/4020-elevator-requests-i) |
 ## Monotonic Stack

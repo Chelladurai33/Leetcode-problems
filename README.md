@@ -99,6 +99,7 @@
 | [3895-count-digit-appearances](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3895-count-digit-appearances) |
 | [3903-smallest-stable-index-i](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3903-smallest-stable-index-i) |
 | [3917-count-indices-with-opposite-parity](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3917-count-indices-with-opposite-parity) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3978-unique-middle-element](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3978-unique-middle-element) |
 | [4020-elevator-requests-i](https://github.com/Chelladurai33/Leetcode-problems/tree/master/4020-elevator-requests-i) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Chelladurai33/Leetcode-problems/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
@@ -640,6 +641,7 @@
 | [1140-stone-game-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1140-stone-game-ii) |
 | [2256-minimum-average-difference](https://github.com/Chelladurai33/Leetcode-problems/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Chelladurai33/Leetcode-problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Zero-Sum Game
 |  |
 | ------- |

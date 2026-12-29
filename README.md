@@ -11,6 +11,7 @@
 | [0027-remove-element](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0046-permutations](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0051-n-queens) |
 | [0059-spiral-matrix-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0059-spiral-matrix-ii) |
@@ -336,6 +337,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0015-3sum) |
+| [0047-permutations-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0215-kth-largest-element-in-an-array) |
@@ -453,6 +455,7 @@
 |  |
 | ------- |
 | [0046-permutations](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0090-subsets-ii) |

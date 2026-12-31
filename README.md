@@ -748,6 +748,7 @@
 |  |
 | ------- |
 | [0841-keys-and-rooms](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0841-keys-and-rooms) |
+| [1791-find-center-of-star-graph](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1791-find-center-of-star-graph) |
 ## Bucket Sort
 |  |
 | ------- |

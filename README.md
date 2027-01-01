@@ -439,6 +439,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0275-h-index-ii](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0300-longest-increasing-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0400-nth-digit](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0400-nth-digit) |
@@ -761,4 +762,8 @@
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/Chelladurai33/Leetcode-problems/tree/master/1025-divisor-game) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Chelladurai33/Leetcode-problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
